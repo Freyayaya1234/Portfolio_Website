@@ -1,0 +1,176 @@
+html {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    background: linear-gradient(rgb(0, 225, 255), rgb(3, 120, 216), rgb(0, 76, 216), navy);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+  
+  body{
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      font-family:'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', 'sans-serif';
+  }
+
+
+
+/* Sidebar CSS */
+
+  .sidenav {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      z-index: 1;
+      top: 0;
+      left: 0;
+      background-color: #000080;
+      overflow-x: hidden;
+      transition: 0.5s;
+      padding-top: 60px;
+      white-space: nowrap;
+    }
+   
+    .sidenav a {
+      padding: 8px 8px 8px 32px;
+      text-decoration: none;
+      font-size: 25px;
+      color: #71c0e1;
+      display: block;
+      transition: 0.3s;
+    }
+   
+    .sidenav a:hover {
+      color: #f1f1f1;
+    }
+
+    .sidenav .active {
+      color: white;
+      background-color: black;
+    }
+   
+    .sidenav .closebtn {
+      position: absolute;
+      top: 0;
+      right: 25px;
+      font-size: 36px;
+      margin-left: 50px;
+    }
+   
+    @media screen and (max-height: 450px) {
+      .sidenav {padding-top: 15px;}
+      .sidenav a {font-size: 18px;}
+    }
+
+
+
+
+    /* Image banner css */
+
+  .banner {
+      /* The image used */
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(image/rsz_1pexels.jpg);
+      background-repeat: no-repeat;
+      background-size: 100%;
+      background-position: center;
+      position: relative;
+      width: 100%;
+      height: 40%;
+    }
+  
+  .text{
+    text-align: center;
+    color: white;
+    line-height: 2;
+  }
+  
+  .btn{
+    padding: 10px 25px;
+    border: none;
+    border-radius: 4px;
+    background-color: lightblue; 
+  }
+  
+  .btn :hover{
+    cursor: pointer;
+    background-color: gray;
+  }
+
+
+
+/* Gallery CSS */
+
+#gallery {
+  float: center;
+  line-height:0;
+  -webkit-column-count:5; /* split it into 5 columns */
+  -webkit-column-gap:5px; /* give it a 5px gap between columns */
+  -moz-column-count:5;
+  -moz-column-gap:5px;
+  column-count:5;
+  column-gap:5px;
+ }
+
+
+#gallery img {
+  width: 100% !important;
+  height: auto !important;
+  margin-bottom: 5px; /* to match column gap */
+  filter: grayscale(100%);
+  transition: filter 1s;
+}
+
+#gallery img:hover {
+  filter:none;
+}
+
+
+@media (max-width: 1200px) {
+  #gallery {
+   -moz-column-count:    4;
+   -webkit-column-count: 4;
+   column-count:         4;
+  }
+}
+
+
+@media (max-width: 1000px) {
+  #gallery {
+   -moz-column-count:    3;
+   -webkit-column-count: 3;
+   column-count:         3;
+  }
+}
+
+
+@media (max-width: 800px) {
+  #gallery {
+   -moz-column-count:    2;
+   -webkit-column-count: 2;
+   column-count:         2;
+  }
+}
+
+
+@media (max-width: 400px) {
+  #gallery {
+   -moz-column-count:    1;
+   -webkit-column-count: 1;
+   column-count:         1;
+  }
+}
+
+
+/* Sections CSS for style above/under pictures */
+
+section {
+  background-color: #427bd2;
+}
+
+section img{
+  float: right;
+  
+}
