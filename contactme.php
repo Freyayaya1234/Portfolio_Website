@@ -9,10 +9,13 @@
 <body>
 <?php
 // If form submitted, insert values into the database. Placeholder!!!!
-if (isset($_POST['email'] and $_POST['message'])){
+if (isset($_POST['email'])){
     $email = filter_var($_POST['email'],  FILTER_SANITIZE_EMAIL);
     $message = $_POST['message'];
-    mail('horlefreya@gmail.com', 'Message from your potfolio website:', $message, $email)''
+    $to = "horlefreya@gmail.com";
+    $headers = "From: " . $email . "\r\n";
+    $headers .= "Reply-To: " . $email . "\r\n";
+    mail($to, "Portfolio Website Contact Form" , $message, $headers);
 	
     // Remove all illegal characters from email
     //$email = filter_var($email, FILTER_SANITIZE_EMAIL);
@@ -25,7 +28,7 @@ if (isset($_POST['email'] and $_POST['message'])){
     } else {
        echo "<div class='form'>
 <h3>Email is invalid.</h3>
-<br/>Click here to <a style='color: #000000' href='contactme.php'>Try again</a></div>";
+<br/>Click here to <a style='color: #fff' href='contactme.php'>Try again</a></div>";
 	}
     }else{
 ?>
@@ -38,7 +41,7 @@ if (isset($_POST['email'] and $_POST['message'])){
     <a class="active" href="contactme.php">Contact Me</a>
   </div>
 
-  <span style="color:navy;font-size:40px;cursor:pointer" onclick="openNav()">&#9776; Menu</span>
+  <span style="color:white;font-size:40px;cursor:pointer" onclick="openNav()">&#9776;Menu</span>
  
 <script src="sideNav.js"></script>
 
@@ -47,7 +50,7 @@ if (isset($_POST['email'] and $_POST['message'])){
 <form action="" method="post" name="contact">
 <input type="text" name="email" placeholder="Email" required />
 <input type="text" name="message" placeholder="Write message here..." required />
-<input name="submit" type="submit" value="Submit" /> <!--check if this works later!-->
+<br><input name="submit" type="submit" value="Submit" /> <!--check if this works later!-->
 </form>
 </div>
 <?php } ?>

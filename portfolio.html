@@ -6,42 +6,86 @@
   <meta name="viewport" content="width=device-width">
   <title>My Portfolio</title>
   <link href="general.css" rel="stylesheet" type="text/css" />
+  <link href="style.css" rel="stylesheet" type="text/css" />
 </head>
 
 <body>
-  
-  <div class="banner">
 
-      <div id="mySidenav" class="sidenav">
-        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
-        <a href="home.html">Home</a>
-        <a href="aboutme.html">About Me</a>
-        <a class="active" href="portfolio.html">Portfolio</a>
-        <a href="contactme.php">Contact Me</a>
-      </div>
+    <div id="mySidenav" class="sidenav">
+      <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+      <a href="home.html">Home</a>
+      <a href="aboutme.html">About Me</a>
+      <a class="active" href="portfolio.html">Portfolio</a>
+      <a href="contactme.php">Contact Me</a>
+    </div>
   
-      <span style="color:white;font-size:40px;cursor:pointer" onclick="openNav()">&#9776;Menu</span>
+    <span style="color:white;font-size:40px;cursor:pointer" onclick="openNav()">&#9776;Menu</span>
      
-      <script src="sideNav.js"></script>
+    <script src="sideNav.js"></script>
 
-  </div>
-
-    <div id="gallery">
+    <!--<div id="gallery">
   
-    <img src="images/class.jpg">
-    <img src="images/things.jpg">
-    <img src="images/rope.jpg">
-    <img src="images/lifting.jpg">
-    <img src="images/weights.jpg">
-    <img src="images/morestuff.jpg">
-    <img src="images/trainer.jpg">
-    <img src="images/stuff.jpg">
-    <img src="images/exercise.jpg">
-    <img src="images/fitness.jpg">
+    <img src="images/PerceptionAI.png">
+    <img src="images/test1.png">
+    <img src="images/test2.png">
+    <img src="images/test3.png">
+    <img src="images/test4.png">
+    <img src="images/codev1.png">
+    <img src="images/codev2.png">
+    <img src="images/AutoScreenshot.png">
+    <img src="images/Screenshot 2026-12-08 154359.png">
+    <img src="images/Screenshot 2026-12-08 150510.png">
     
+    </div>-->
+
+
+  <div id="container">
+
+    <div id="infobox" class="infotext">
+      <h3 style="color: white;">Horror Game Prototype</h3>
+      <p>An unfinished horror project from university.
+        <br>It is currently on its second testing iteration and has many unpatched bugs.</p>
+        <p>I was inspired by horror games such as Five Nights At Freddy's, leading me to create a functioning clock system using Unreal Engine 5 blueprints.</p>
+        <p>I will recreate this in C++ and upload it to GitHub after gameplay elements have been fixed.</p>
+    </div>
+
+    <div id="infobox" class="infopic">
+      <img src="images/test1.png">
+      <p><a href="https://github.com/Freyayaya1234/FinalHorrorProjectY1">Horror game GitHub repository</a></p>
+      
+    </div>
+
+    <div id="infobox" class="infotext">
+      <h3 style="color: white;">Networking Module Project</h3>
+      <p>A Networking module project.
+        <br>Has some small bugs but ultimately runs extremely well.</p>
+        <p>Using Unreal Engine and C++, I created a very basic multiplayer PvP shooter game (used models from FAB)</p>
+        <p>Is currently public on GitHub and I will continue to work on it over the next year.</p>
+    </div>
+
+    <div id="infobox" class="infopic">
+      <img src="images/networking.png">
+      <p><a href="https://github.com/Freyayaya1234/AI_and_Networking_UE">Networking GitHub repository</a></p>
+      
+    </div>
+
+    <div id="infobox" class="infotext">
+      <h3 style="color: white;">AI Module Project</h3>
+      <p>An AI module project.
+        <br>My favourite module and project so far, this project has very small bugs.</p>
+        <p>Using Unreal Engine and C++, I created AI with sight and hearing to add to the networking project at a later date.</p>
+        <p>Is currently public on GitHub and I will continue to work on it over the next year with networking.</p>
+    </div>
+
+    <div id="infobox" class="infopic">
+      <img src="images/AI.png">
+      <p><a href="https://github.com/Freyayaya1234/AI_and_Networking_UE">AI GitHub repository</a></p>
+      
+    </div>
+
   </div>
 
-  
+  <h2 class="text" style="text-decoration: underline;">More work will be added soon!</h2>
   
 </body>
 

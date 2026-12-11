@@ -72,7 +72,7 @@ html {
 
   .banner {
       /* The image used */
-      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(image/rsz_1pexels.jpg);
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(images/banner2.jpg);
       background-repeat: no-repeat;
       background-size: 100%;
       background-position: center;
